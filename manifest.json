@@ -1,0 +1,31 @@
+{
+	"manifest_version": 3,
+	"name": "Redshellify",
+	"version": "1.0",
+	"description": "Adds Redshell to all YouTube thumbnails.",
+
+	"icons": {
+		"48": "icons/48.png",
+		"96": "icons/96.png"
+	},
+
+	"web_accessible_resources": [
+		{
+			"resources": ["custom.png"],
+			"matches": ["*://*about:sanitized*"]
+		}
+	],
+
+	"content_scripts": [
+		{
+			"matches": ["*://*about:sanitized*"],
+			"js": ["redshellify.js"]
+		}
+	],
+
+	"browser_specific_settings": {
+		"gecko": {
+			"id": "redshellify@redshellnumber2.fan"
+		}
+	}
+}
