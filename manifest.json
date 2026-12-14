@@ -2,7 +2,7 @@
 	"manifest_version": 3,
 	"name": "Redshellify",
 	"version": "1.0",
-	"description": "Adds Redshell to all YouTube thumbnails.",
+	"description": "This extension adds Redshell to all YouTube thumbnails.",
 
 	"icons": {
 		"48": "icons/48.png",
@@ -11,14 +11,14 @@
 
 	"web_accessible_resources": [
 		{
-			"resources": ["custom.png"],
-			"matches": ["*://*about:sanitized*"]
+			"resources": ["shell.png"],
+			"matches": ["*://*.youtube.com/*"]
 		}
 	],
 
 	"content_scripts": [
 		{
-			"matches": ["*://*about:sanitized*"],
+			"matches": ["*://*.youtube.com/*"],
 			"js": ["redshellify.js"]
 		}
 	],
