@@ -9,10 +9,9 @@ It's real!
 
 ## Chromium
 Manual installation is the only way to distribute this on chrome right now
-* Download the `.crx` file from the release page
-* Open chrome://extensions in your browser
+* Download the `.crx` file from the source code
+* Open `chrome://extensions` in your browser
 * Drag and drop the `.crx` file into the page
 
 ## Firefox
-* Go to the mozilla addons page
-* Simply download normally
+* Not supported yet
