@@ -17,4 +17,4 @@ Manual installation is the only way to distribute this on chrome
 * You can disable developer mode after
 
 ## Firefox
-* Not supported YET
+* Not supported YET, but you can download the source code and load it as a temporary extension if you REALLY want to
