@@ -9,7 +9,7 @@ It's real!
 
 ## Chromium
 Manual installation is the only way to distribute this on chrome
-* Download the `.crx` file from the source code
+* Download the `.crx` file from the [releases](https://github.com/MeZendy/redshellify/releases) page
 * * Click on `redshellify-main.crx` > Download raw file
 * Open `chrome://extensions` in your browser
 * Enable developer mode
